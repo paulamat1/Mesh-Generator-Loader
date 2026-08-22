@@ -1,0 +1,1 @@
+This computer graphics project builds a 3D scene from object definitions stored in an input file. It supports spheres, cylinders, cones, and cuboids, which are converted into triangular meshes and displayed on the screen. Users can interactively rotate and transform the scene to inspect the generated objects from different perspectives. 
